@@ -1,4 +1,4 @@
-import { FaTelegramPlane } from "react-icons/fa"
+import { FaWhatsapp } from "react-icons/fa"
 import { useAnalytics } from "../../hooks/useAnalytics"
 import SectionTitle from "../../components/SectionTitle/SectionTitle"
 import { useCountUp } from "../../hooks/useCountUp"
@@ -68,13 +68,13 @@ export default function Sobre() {
 
                     <a
                         className="whatsapp-btn"
-                        href="https://telegram.me/messiasalex"
-                        title=" Telegram"
+                        href="https://wa.me/5521998138903"
+                        title="Whatsapp"
                         target="_blank"
                         rel="noreferrer"
-                        onClick={() => trackEvent("Clique_Rede_Contato", { meio_contato: "Telegram_Sobre" })}
+                        onClick={() => trackEvent("Clique_Rede_Contato", { meio_contato: "Whatsapp_Sobre" })}
                     >
-                        <FaTelegramPlane /> Enviar mensagem
+                        <FaWhatsapp /> Enviar mensagem
                     </a>
                 </div>
             </div>

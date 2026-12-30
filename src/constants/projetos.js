@@ -18,6 +18,25 @@ export const PROJETOS = [
             backRepo: "https://github.com/MessiahDev/FinanceiroApi",
             frontRepo: "https://github.com/MessiahDev/financeiro-web",
         },
-    aviso: "A API está hospedada no plano gratuito do Render e pode levar até 50 segundos para acordar na primeira visita do dia. Caso apareça 404 NOT FOUND, feche a aba e tente novamente.",
+        aviso: "A API está hospedada no plano gratuito do Render e pode levar até 50 segundos para acordar na primeira visita do dia. Caso apareça 404 NOT FOUND, feche a aba e tente novamente.",
+    },
+    {
+        nome: "Concreto Urbano RJ",
+        periodo: "2026",
+        imagem: "/concreto-urbano-dashboard.webp",
+        descricao: "Site institucional para uma empresa de concreto bombeado e usinado do Rio de Janeiro, criado para apresentar o serviço, exibir obras realizadas e transformar visitantes em pedidos de orçamento pelo WhatsApp.",
+        destaques: [
+            "Chamadas para orçamento via WhatsApp no cabeçalho e na seção principal",
+            "Galeria de obras para demonstrar a experiência da empresa",
+            "Navegação em página única: Início, Depoimentos, Obras e Sobre",
+            "Layout responsivo para celular e desktop",
+            "Componentes React reutilizáveis e dados da empresa centralizados em um só arquivo",
+            "Publicado na Vercel",
+        ],
+        stack: ["React", "JavaScript", "Vite", "Tailwind CSS v4", "Vercel"],
+        links: {
+            demo: "https://concreto-urbano-rj.vercel.app/",
+            frontRepo: "https://github.com/MessiahDev/concreto-urbano-rj",
+        },
     },
 ]

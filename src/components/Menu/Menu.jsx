@@ -92,11 +92,11 @@ export default function Menu({ goToSection, activeSection }) {
 
                 <a
                     className="nav-drawer__cta"
-                    href="https://telegram.me/messiasalex"
-                    title="Telegram"
+                    href="https://wa.me/5521998138903"
+                    title="Whatsapp"
                     target="_blank"
                     rel="noreferrer"
-                    onClick={() => trackEvent("Clique_Rede_Contato_Mobile", { meio_contato: "Telegram_MenuMobile_CTA" })}
+                    onClick={() => trackEvent("Clique_Rede_Contato_Mobile", { meio_contato: "Whatsapp_MenuMobile_CTA" })}
                 >
                     Entrar em contato
                 </a>

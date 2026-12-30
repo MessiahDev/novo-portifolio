@@ -1,4 +1,4 @@
-import { FaTelegramPlane, FaEnvelope, FaLinkedinIn } from "react-icons/fa"
+import { FaWhatsapp, FaEnvelope, FaLinkedinIn } from "react-icons/fa"
 import { useAnalytics } from "../../hooks/useAnalytics"
 import SectionTitle from "../../components/SectionTitle/SectionTitle"
 import { CONTATO_INFO } from "../../constants/contato"
@@ -6,8 +6,7 @@ import { useReveal } from "../../hooks/useReveal"
 import "./Contato.css"
 
 const ICON_MAP = {
-    // FaWhatsapp: <FaWhatsapp />,
-    FaTelegramPlane: <FaTelegramPlane />,
+    FaWhatsapp: <FaWhatsapp />,
     FaEnvelope: <FaEnvelope />,
     FaLinkedinIn: <FaLinkedinIn />,
 }
